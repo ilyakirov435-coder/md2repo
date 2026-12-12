@@ -11,7 +11,7 @@
 
 ### Вариант 1. Через Git (рекомендуется)
 ```bash
-git clone https://github.com
+git clone https://github.com (https://github.com/ilyakirov435-coder/md2repo)
 cd md2repo
 ```
 
