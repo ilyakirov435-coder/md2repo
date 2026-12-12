@@ -11,9 +11,7 @@
 
 ### Вариант 1. Через Git (рекомендуется)
 ```bash
-$repo = "ilyakirov435-coder/md2repo"
-git clone "https://github.com"
-cd md2repo
+git clone https://github.com/ilyakirov435-coder/md2repo.git; cd md2repo
 ```
 
 ### Вариант 2. Скачать ZIP-архивом
