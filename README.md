@@ -11,7 +11,8 @@
 
 ### Вариант 1. Через Git (рекомендуется)
 ```bash
-git clone https://github.com (https://github.com/ilyakirov435-coder/md2repo)
+$repo = "ilyakirov435-coder/md2repo"
+git clone "https://github.com"
 cd md2repo
 ```
 
